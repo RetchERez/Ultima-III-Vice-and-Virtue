@@ -1,2 +1,31 @@
-# Ultima-Vice-and-Virtue-Releases
-Ultima III NES fan patch: morality, local reputation, consequences, independent quest routes, and graphical and menu fixes.
+# Ultima: Vice & Virtue v1.0
+
+**By RetchERezzed**
+
+An unofficial NES ROM hack of Ultima III: Exodus that expands player freedom and consequences while retaining the original adventure and its challenge.
+
+[Download the v1.0 BPS patch ZIP](Ultima_Vice_and_Virtue_v1.0.zip)
+
+## Features
+
+- Persistent civilian mortality, local crime history and legal consequences.
+- Townspeople recognize local goodwill, distrust and wanted status through existing dialogue.
+- Optional aid, relief and protection deeds, with local restitution and pardon.
+- An independent campsite offering essential services and quest instruction fallback.
+- Complete the original quest on lawful or criminal paths, with conditional historical epilogues.
+- Full standalone Fixes improvements, including scrolling repairs, reduced sprite flicker, dungeon map sprite restoration and faster menu navigation.
+
+## Installation
+
+Apply the BPS patch included in the ZIP to your own clean, headered USA NES ROM. The ZIP includes the full readme.txt.
+
+| Check | CRC32 |
+|---|---|
+| Clean ROM | AF09AF09 |
+| Patched ROM | CEAD862D |
+
+## Compatibility
+
+Requires an emulator supporting MMC3 (mapper 4), 512 KB PRG, 8 KB CHR RAM, four-screen nametable memory and battery SRAM. Extended/unlimited sprites are recommended to reduce hardware-limit sprite dropout. Physical NES cartridges are unverified. Walking and progressive window reveals may be slower due to the revised rendering preparation. Start a fresh game, back up saves and do not stack with other patches. Do not reuse earlier emulator save states.
+
+This is an unofficial fan patch. No ROM, BIOS or emulator is included.
