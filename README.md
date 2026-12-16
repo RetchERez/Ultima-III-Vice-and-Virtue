@@ -1,10 +1,12 @@
-# Ultima: Vice & Virtue v1.0
+# Ultima III: Vice & Virtue v1.0
 
 **By RetchERezzed**
 
 An unofficial NES ROM hack of Ultima III: Exodus that expands player freedom and consequences while retaining the original adventure and its challenge.
 
-[Download the v1.0 BPS patch ZIP](Ultima_Vice_and_Virtue_v1.0.zip)
+![Native v1.0 gameplay preview](Ultima_III_Vice_and_Virtue_v1.0_15s.gif)
+
+[Download the v1.0 BPS patch ZIP](Ultima_III_Vice_and_Virtue_v1.0.zip)
 
 ## Features
 
