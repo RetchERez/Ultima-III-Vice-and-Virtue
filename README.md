@@ -1,4 +1,4 @@
-# Ultima III: Vice & Virtue v1.0
+# Ultima III: Vice & Virtue v1.1
 
 **By RetchERezzed**
 
@@ -6,7 +6,7 @@ An unofficial NES ROM hack of Ultima III: Exodus that expands player freedom and
 
 ![Native v1.0 gameplay preview](Ultima_III_Vice_and_Virtue_v1.0_15s.gif)
 
-[Download the v1.0 BPS patch ZIP](Ultima_III_Vice_and_Virtue_v1.0.zip)
+[Download the v1.1 BPS patch ZIP](Ultima_III_Vice_and_Virtue_v1.1.zip)
 
 ## Features
 
@@ -17,13 +17,18 @@ An unofficial NES ROM hack of Ultima III: Exodus that expands player freedom and
 - Complete the original quest on lawful or criminal paths, with conditional historical epilogues.
 - Full standalone Fixes improvements, including scrolling repairs, reduced sprite flicker, dungeon map sprite restoration and faster menu navigation.
 
+## v1.1 update
+
+Rebuilt for the clean USA dump with the NES 2.0 header (CRC32 DBD44D33). The patched ROM is byte-for-byte identical to v1.0, verified by two independent BPS application checks. No gameplay changes. This release does not accept the older AF09AF09 header or other header variants.
+
 ## Installation
 
 Apply the BPS patch included in the ZIP to your own clean, headered USA NES ROM. The ZIP includes the full readme.txt.
 
 | Check | CRC32 |
 |---|---|
-| Clean ROM | AF09AF09 |
+| Clean headered ROM | DBD44D33 |
+| Headerless PRG (identification only) | A4062017 |
 | Patched ROM | CEAD862D |
 
 ## Compatibility
